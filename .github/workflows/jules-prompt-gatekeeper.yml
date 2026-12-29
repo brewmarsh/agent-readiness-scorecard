@@ -1,4 +1,4 @@
-name: 'Jules: Prompt Gatekeeper'
+name: 'AGY: Prompt Gatekeeper'
 
 on:
   issues:
@@ -80,11 +80,11 @@ jobs:
                 body: `🛑 **Prompt Physics Check Failed**\nI cannot start this task yet because the prompt instructions are ambiguous.\n\n### Suggested Improvements:\n${suggestions}`
               });
             } else {
-              // Pass: Hand-off to Jules by adding label
+              // Pass: Hand-off to AGY by adding label
               await github.rest.issues.addLabels({
                 owner: context.repo.owner,
                 repo: context.repo.repo,
                 issue_number: number,
-                labels: ['jules']
+                labels: ['agy']
               });
             }
